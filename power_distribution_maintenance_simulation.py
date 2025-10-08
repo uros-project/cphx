@@ -674,7 +674,7 @@ def main():
     sim.yieldless(False)
     
     # 创建仿真实例（带动画）
-    simulation = MaintenanceSimulation(simulation_time=float('inf'), animation=True)
+    simulation = MaintenanceSimulation(simulation_time=10, animation=True)
     
     # 运行仿真
     simulation.run_simulation()
